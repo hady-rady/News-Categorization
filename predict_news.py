@@ -1,7 +1,11 @@
 import re
 import joblib
 import nltk
+import nltk
+nltk.download('punkt')
 nltk.download('stopwords')
+nltk.download('wordnet')
+nltk.download('omw-1.4')
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
 
@@ -51,3 +55,4 @@ if __name__ == "__main__":
     print("Label:", lbl)
     print("Prob:", p)
     print("All probs:", probs)
+
